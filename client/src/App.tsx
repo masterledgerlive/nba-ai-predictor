@@ -5,12 +5,24 @@ import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
+import Games from "./pages/Games";
+import Probabilities from "./pages/Probabilities";
+import Divergence from "./pages/Divergence";
+import Backtest from "./pages/Backtest";
+import Pipeline from "./pages/Pipeline";
+import Accuracy from "./pages/Accuracy";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
-      <Route path={"/"} component={Home} />
+      <Route path={"\t/"} component={Home} />
+      <Route path={"/games"} component={Games} />
+      <Route path={"/probabilities"} component={Probabilities} />
+      <Route path={"/divergence"} component={Divergence} />
+      <Route path={"/backtest"} component={Backtest} />
+      <Route path={"/pipeline"} component={Pipeline} />
+      <Route path={"/accuracy"} component={Accuracy} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

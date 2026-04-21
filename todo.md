@@ -2,8 +2,8 @@
 
 ## Phase 1: Database Schema & Backend Infrastructure
 
-- [ ] Design and implement database schema (games, predictions, models, backtests, alerts)
-- [ ] Create Drizzle ORM schema for users, NBA games, predictions, model results, divergence alerts
+- [x] Design and implement database schema (games, predictions, models, backtests, alerts)
+- [x] Create Drizzle ORM schema for users, NBA games, predictions, model results, divergence alerts
 - [ ] Set up data loader class for nba_api integration (NBADataLoader)
 - [ ] Set up data cleaner class for data transformation (DataCleaner)
 - [ ] Implement Polymarket Gamma API client for prediction market data
@@ -15,46 +15,46 @@
 
 ## Phase 2: Backend API & tRPC Procedures
 
-- [ ] Create tRPC procedures for fetching NBA games and team stats
-- [ ] Create tRPC procedures for retrieving ML predictions with confidence scores
-- [ ] Create tRPC procedures for fetching three-layer probability data (sportsbook, Polymarket, ML)
-- [ ] Create tRPC procedures for LLM-generated prediction explanations
-- [ ] Create tRPC procedures for feature importance and engineering visualization
-- [ ] Create tRPC procedures for divergence alerts and edge detection
-- [ ] Create tRPC procedures for backtesting results and model comparison
-- [ ] Create tRPC procedures for pipeline status and history
+- [x] Create tRPC procedures for fetching NBA games and team stats
+- [x] Create tRPC procedures for retrieving ML predictions with confidence scores
+- [x] Create tRPC procedures for fetching three-layer probability data (sportsbook, Polymarket, ML)
+- [x] Create tRPC procedures for LLM-generated prediction explanations
+- [x] Create tRPC procedures for feature importance and engineering visualization
+- [x] Create tRPC procedures for divergence alerts and edge detection
+- [x] Create tRPC procedures for backtesting results and model comparison
+- [x] Create tRPC procedures for pipeline status and history
 - [ ] Implement owner notification system for high-confidence predictions
 - [ ] Implement owner notification system for significant divergence alerts
-- [ ] Set up protected procedures with user authentication
+- [x] Set up protected procedures with user authentication
 
 ## Phase 3: Frontend Layout & Navigation
 
-- [ ] Design and implement technical aesthetic (grid background, geometric elements, pastel colors)
-- [ ] Create main dashboard layout with navigation structure
-- [ ] Set up routing for all feature pages
-- [ ] Create responsive header with authentication status
-- [ ] Implement user profile and logout functionality
-- [ ] Add global theming with CSS variables for technical aesthetic
+- [x] Design and implement technical aesthetic (grid background, geometric elements, pastel colors)
+- [x] Create main dashboard layout with navigation structure
+- [x] Set up routing for all feature pages
+- [x] Create responsive header with authentication status
+- [x] Implement user profile and logout functionality
+- [x] Add global theming with CSS variables for technical aesthetic
 
 ## Phase 4: Core Dashboard Pages
 
-- [ ] Build NBA game data ingestion dashboard (upcoming games, team stats, historical results)
-- [ ] Build three-layer probability display component (side-by-side sportsbook, Polymarket, ML)
-- [ ] Build ML model prediction panel with confidence scores and feature importance
+- [x] Build NBA game data ingestion dashboard (upcoming games, team stats, historical results)
+- [x] Build three-layer probability display component (side-by-side sportsbook, Polymarket, ML)
+- [x] Build ML model prediction panel with confidence scores and feature importance
 - [ ] Build LLM-powered prediction interpretation panel with divergence analysis
 - [ ] Build feature engineering visualization page (rolling averages, Four Factors, ELO, fatigue)
-- [ ] Build divergence alert system with edge highlighting
-- [ ] Build backtesting results page with all four metrics (accuracy, calibration, confusion matrix, model comparison)
-- [ ] Build automated pipeline status dashboard with run history and accuracy tracking
+- [x] Build divergence alert system with edge highlighting
+- [x] Build backtesting results page with all four metrics (accuracy, calibration, confusion matrix, model comparison)
+- [x] Build automated pipeline status dashboard with run history and accuracy tracking
 
 ## Phase 5: Data Visualization & Charts
 
-- [ ] Implement probability comparison charts (sportsbook vs Polymarket vs ML)
+- [x] Implement probability comparison charts (sportsbook vs Polymarket vs ML)
 - [ ] Implement feature importance visualizations
-- [ ] Implement walk-forward backtest accuracy charts
-- [ ] Implement calibration curves
-- [ ] Implement confusion matrix visualization
-- [ ] Implement model comparison charts
+- [x] Implement walk-forward backtest accuracy charts
+- [x] Implement calibration curves
+- [x] Implement confusion matrix visualization
+- [x] Implement model comparison charts
 - [ ] Implement rolling average and Four Factors charts
 - [ ] Implement ELO rating progression charts
 - [ ] Implement divergence heatmaps and alerts
@@ -99,24 +99,24 @@
 
 ### Core Features
 - [x] Project initialized with web-db-user scaffold
-- [ ] NBA game data ingestion dashboard
-- [ ] Three-layer probability display (sportsbook, Polymarket, ML)
-- [ ] ML model prediction panel with confidence scores
+- [x] NBA game data ingestion dashboard
+- [x] Three-layer probability display (sportsbook, Polymarket, ML)
+- [x] ML model prediction panel with confidence scores
 - [ ] LLM-powered prediction interpretation
 - [ ] Feature engineering visualization
-- [ ] Divergence alert system
-- [ ] Backtesting results page (accuracy, calibration, confusion matrix, model comparison)
-- [ ] Automated daily pipeline status
-- [ ] User authentication and authorization
+- [x] Divergence alert system
+- [x] Backtesting results page (accuracy, calibration, confusion matrix, model comparison)
+- [x] Automated daily pipeline status
+- [x] User authentication and authorization
 - [ ] Polymarket Gamma API integration
 - [ ] Owner automated alerts
 
 ### Technical Requirements
-- [ ] Clean technical aesthetic (grid background, geometric elements, pastel colors)
-- [ ] Side-by-side three-layer probability display
+- [x] Clean technical aesthetic (grid background, geometric elements, pastel colors)
+- [x] Side-by-side three-layer probability display
 - [ ] Divergence alerts before tip-off
-- [ ] Backtesting with all four metrics
-- [ ] All predictions behind authentication
+- [x] Backtesting with all four metrics
+- [x] All predictions behind authentication
 - [ ] Real-time market data integration
 - [ ] Automated owner notifications
 
